@@ -79,6 +79,7 @@ const wisley = {
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=wisley7l&repo=claude-code-sdd-toolkit&theme=tokyonight&hide_border=true" alt="claude-code-sdd-toolkit"/>
   </a>
 </p>
+
 ---
 
 <p align="center">
