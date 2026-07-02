@@ -2,12 +2,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:0D1117&height=220&section=header&text=Wisley%20Alves&fontSize=40&fontColor=FFFFFF&desc=Backend%20Developer&descSize=16&descAlignY=75" width="100%"/>
 </p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=1F6FEB&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=60&lines=Building+fast+things+at+the+edge+⚡;TypeScript+%7C+Serverless+%7C+Edge+Computing" alt="Typing SVG" />
-</h3>
-
 <p align="center">
-  <a href="https://linkedin.com/in/wisley-alves">
+  <a href="https://linkedin.com/in//wisley-j-alves-87253b5a">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/wisley7l">
