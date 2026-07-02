@@ -78,11 +78,7 @@ const wisley = {
   <a href="https://github.com/wisley7l/claude-code-sdd-toolkit">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=wisley7l&repo=claude-code-sdd-toolkit&theme=tokyonight&hide_border=true" alt="claude-code-sdd-toolkit"/>
   </a>
-  <a href="https://github.com/wisley7l/PoC-CF-Worker-StoreApi-E-com">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wisley7l&repo=PoC-CF-Worker-StoreApi-E-com&theme=tokyonight&hide_border=true" alt="PoC-CF-Worker-StoreApi-E-com"/>
-  </a>
 </p>
-
 ---
 
 <p align="center">
